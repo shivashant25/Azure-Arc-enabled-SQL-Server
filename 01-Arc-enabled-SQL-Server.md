@@ -15,13 +15,13 @@ In this lab, you will complete the following tasks:
  
 In this task, you are going to connect your on-prem Hyper-V SQL Server VM to Azure using Azure Arc, so it can be managed like a native Azure resource. The script installs the Azure Arc SQL extension to enable this connection.
 
-1. On the **Azure Portal** page, in Search resources, services and docs (G+/) box at the top of the portal, enter **Azure Arc (1)**, and then select **Azure Arc** **(2)** under services.
+1. On the **Azure Portal** page, in **Search resources, services and docs (G+/)** box at the top of the portal, type **Azure Arc (1)**, and then select **Azure Arc** **(2)** under services.
   
    ![](media/E1T1S1.png) 
     
 1. On the **Azure Arc | SQL servers** page, from the left navigation pane under **Data services** select **SQL servers (1)**, then click on the **+ Add (2)** to create **SQL Server Azure Arc**.  
   
-   ![](media/sqlsrvradd.png) 
+   ![](media/sqlsrvradd-1.png) 
     
 1. In the **Add existing SQL Server instances** page, click on **Connect SQL Server instances**. 
  
@@ -40,11 +40,10 @@ In this task, you are going to connect your on-prem Hyper-V SQL Server VM to Azu
      - **Region**: **<inject key="Region" enableCopy="false"/>(3)**
      - **Operating system**: Select **Windows** **(4)**
      - **Server Name**: Enter **SQLVM** **(5)**
-     - **License Type**: Select **I want to license my production environment on this server with Enterprise or Standard edition using pay-as-you-go ("PAYG")(6)**
+     - **License Type**: Select **I have a production environment on this server with Enterprise or Standard edition covered by Software Assurance or SQL subscription ("Paid") (6)**
      - Now, click on the **Next: Tags (7)** button.
       
-
-       ![](media/srvdet.png)
+       ![](media/srvdet-1.png)
          
 1. In the **Tags** tab, keep it default and click on **Next: Run script**.
 
@@ -142,12 +141,13 @@ In this task, you will use the previously copied script inside the sql VM that i
  
    ![](media/ovr.png)    
 
-    > **Congratulations** on completing the task! Now, it's time to validate it. Here are the steps:
-    > - Hit the Validate button for the corresponding task.
-    > - If you receive a success message, you can proceed to the next task.
-    > - If not, carefully read the error message and retry the step, following the instructions in the lab guide. 
-    > - If you need any assistance, please contact us at cloudlabs-support@spektrasystems.com. We are available 24/7 to help you out.
-    <validation step="f00aaa9f-7a98-4314-9310-a1fcd61130aa" />
+> **Congratulations** on completing the task! Now, it's time to validate it. Here are the steps:
+> - Hit the Validate button for the corresponding task.
+> - If you receive a success message, you can proceed to the next task.
+> - If not, carefully read the error message and retry the step, following the instructions in the lab guide. 
+> - If you need any assistance, please contact us at cloudlabs-support@spektrasystems.com. We are available 24/7 to help you out.
+    
+   <validation step="f00aaa9f-7a98-4314-9310-a1fcd61130aa" />
 
 
 ## Summary

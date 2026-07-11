@@ -39,14 +39,13 @@ In this task, you are going to connect your on-prem Hyper-V SQL Server VM to Azu
   
      - **Subscription**: Select the default subscription. **(1)**
      - **Resource group**: Select **sql-arc** from dropdown list.**(2)**
-     - **Region**: **<inject key="Region" enableCopy="false"/>(3)**
-     - **Operating Systems**: Select **Windows(4)**
-     - **Server Name**: Enter **SQLVM2016(5)**
-     - **License Type**: Select **I want to license my production environment on this server with Enterprise or Standard edition using pay-as-you-go ("PAYG")(6)**
+     - **Region**: **<inject key="Region" enableCopy="false"/> (3)**
+     - **Operating Systems**: Select **Windows (4)**
+     - **Server Name**: Enter **SQLVM2016 (5)**
+     - **License Type**: Select **I have a production environment on this server with Enterprise or Standard edition covered by Software Assurance or SQL subscription ("Paid") (6)**
      - Now, click on the **Next: Tags (7)** button. 
          
-
-      ![](media/16det.png) 
+      ![](media/16det-1.png) 
     
 1. In the **Tags** tab, keep it default and click on **Next: Run script**.
 
@@ -159,6 +158,8 @@ In this task, you will learn to enable best practices assessment for an Azure Ar
    ![](media/E2T3S5.png)
 
 1. Once the assessment results status changes from **Partially Succeeded** to **Completed**, click on the **start date** to view results. 
+
+   > **NOTE:** If the assessment results is not showing up, refresh your screen once and check again. 
 
    ![](media/upasmnt.png)
 
