@@ -61,13 +61,13 @@ Your virtual machine is your workhorse throughout the workshop. The lab guide is
  
 To get the lab environment details, you can select the **Environment** tab. Additionally, the credentials will also be emailed to your registered email address.
 
-![](media/GS2.png)
+![](media/GS2-1.png)
  
 ## Utilizing the Split Window Feature
  
 For convenience, you can open the lab guide in a separate window by selecting the **Split Window** button from the top right corner.
  
-![](media/GS3.png)
+![](media/GS3-1.png)
  
 ## Managing Your Virtual Machine
  
@@ -79,8 +79,14 @@ Feel free to **Start, Stop, or Restart (2)** your virtual machine as needed from
 
 To adjust the zoom level for the environment page, click the **A↕ : 100%** icon located next to the timer in the lab environment.
 
-![Zoom In/Zoom Out](media/labzoom.png)  
- 
+![Zoom In/Zoom Out](media/zoom-in-out.png)  
+
+## Resize the Virtual Machine View
+
+Use the **slider (three vertical dots)** located between the **Virtual Machine** and the **Lab Guide** panes to adjust the display size, allowing you to customize the layout based on your preference.
+
+![](media/virtual-machine-resize.png)
+
 ## Let's Get Started with Azure Portal
  
 1. On your virtual machine, click on the **Azure Portal** icon as shown below:
@@ -103,7 +109,7 @@ To adjust the zoom level for the environment page, click the **A↕ : 100%** ico
 
    ![](media/staysign.png)
 
-1. Now you will see the **Azure Portal** dashboard, then click on **Resource groups** from the **Navigate** panel to see the **Resource groups**.
+1. Now, you will see the **Azure Portal** dashboard, then click on **Resource groups** from the **Navigate** panel to see the **Resource groups**.
 
    ![](media/GS10.png "Resource groups")
    
