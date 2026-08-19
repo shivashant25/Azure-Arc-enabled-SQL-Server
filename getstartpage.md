@@ -2,6 +2,10 @@
 
 ### Overall Estimated Duration: 4 Hours
 
+## Lab Scenario 
+
+ Contoso, a global retail company, runs SQL Server databases across multiple on-premises data centers and remote locations. To centrally manage and monitor them, Contoso uses **Azure Arc-enabled SQL Servers** to connect its on-prem SQL instances — both standard and legacy **SQL Server 2016** — to Azure, then builds a unified **Azure Monitor** dashboard for a single-pane-of-glass view across all instances, without migrating the databases to the cloud.
+
 ## Overview
 
 Contoso, a global retail company, operates SQL Server databases across various on-premises data centers and remote locations. To streamline management and enhance visibility, Contoso participates in the Azure Arc enabled SQL Servers - Single Pane of Glass. The workshop guides Contoso through the process of connecting its SQL Server instances to Azure Arc, enabling unified management through the Azure portal.

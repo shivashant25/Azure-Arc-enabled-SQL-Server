@@ -1,6 +1,8 @@
 # Exercise 1: Onboard the On-prem SQLServer to Azure Arc-enabled SQL Server 
 
 ### Estimated Duration: 90 minutes
+
+## Overview
  
 In this exercise, you will onboard an on-premises SQL Server to Azure Arc using PowerShell and the Azure Portal. First, you need to access the SQL Server virtual machine using Hyper-V Manager and log in to the Azure Portal from within the VM. Then, install the Azure Connected Machine Agent using PowerShell to prepare the server for registration. After that, run the Arc registration script to connect the on-prem SQL Server to your Azure environment. Finally, complete the setup by registering the SQL Server with Azure Arc, enabling centralized management and monitoring through the Azure Portal.
 
@@ -152,7 +154,7 @@ In this task, you will use the previously copied script inside the sql VM that i
 
 ## Summary
 
-In this exercise, you onboarded an on-prem SQL Server to Azure Arc using PowerShell commands.
+This exercise covers onboarding an on-premises SQL Server running on a Hyper-V virtual machine to Azure Arc using a PowerShell registration script and device login authentication. Once registered, the server appears as a connected resource in Azure Arc, enabling centralized management and monitoring through the Azure Portal.
 
 Now, click on **Next >>** from the lower right corner to move on to the next exercise.
 
